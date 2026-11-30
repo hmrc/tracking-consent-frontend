@@ -14,6 +14,7 @@
 * [ADR-0010](0010-make-visual-regression-tests-reproducible-on-jenkins.md) - Make visual regression tests reproducible on jenkins
 * [ADR-0011](0011-handle-cookies-extended-by-cookie-consent-filter.md) - Handle cookies extended by CookieConsentFilter
 * [ADR-0012](0012-should-we-add-youtube-cookie-consent.md) - Should we add YouTube cookie consent in `tracking-consent-frontend`?
+* [ADR-0013](0013-implementing-cookie-banner-changes.md) - Should we change a way how we implement and track cookie banner changes?
 * [ADR-1](template.md) - [short title of solved problem and solution]
 
 <!-- adrlogstop -->
