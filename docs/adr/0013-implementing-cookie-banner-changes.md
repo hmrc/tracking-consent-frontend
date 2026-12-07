@@ -1,8 +1,8 @@
 # Should we change a way how we implement and track cookie banner changes?
 
-* Status: proposed
+* Status: accepted
 * Deciders: PlatUI Devs
-* Date: 2026-11-30
+* Date: 2026-12-07
 
 Technical Story: [Investigate if there are other ways we can keep the tracking-consent-frontend cookie banner in sync with govuk-frontend](https://jira.tools.tax.service.gov.uk/browse/PLATUI-4512)
 
