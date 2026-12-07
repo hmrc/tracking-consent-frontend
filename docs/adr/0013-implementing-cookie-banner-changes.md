@@ -22,13 +22,13 @@ Problem is when it comes to the tracking upgrades, as we do not have any automat
 ## Considered Options
 
 * Keep the current process of updating cookie banner
-* Add a checklist to upgrade ticket to look for changes to cookie banner
+* Add a VRT test to HMRC frontend and prompt Cookie Banner check in hmrc-frontend update ticket
 * Write tests to compare the components - like we do in hmrc-frontend
 * Using `govuk-frontend` css directly
 
 ## Decision Outcome
 
-Chosen option: "Add a checklist to upgrade ticket to look for changes to cookie banner", because it's a low effort action that can fulfill the requirements and improve visibility of checks for cookie banner changes.
+Chosen option: "Add a VRT test to HMRC frontend and prompt Cookie Banner check in hmrc-frontend update ticket", because it's a low effort action that can fulfill the requirements and improve visibility of checks for cookie banner changes. Added VRT test make this process more automated.
 
 ### Positive Consequences
 
@@ -50,12 +50,15 @@ The current process is based on the manual checks and devs to catch if there wer
 * Good, because we are checking CHANGELOG to be aware of all the changes
 * Bad, because even our process works there is a risk we would miss this
 
-### Add a checklist to upgrade ticket to look for changes to cookie banner
+### Add a VRT test to HMRC frontend and prompt Cookie Banner check in hmrc-frontend update ticket
 
 We have templates for the upgrade tickets that we can align to our needs.
+Additional VRT test ensure we catch the cookie banner changes in automated way
 
 * Good, because it's additional trigger to make sure we capture the cookie banner changes
 * Good, because low cost and effort
+* Good, because VRT is an automated process
+* Good, because we are able to capture changes before we even start updating tracking-consent-frontend
 * Bad, because can be missed, it's not automated process
 
 ### Write tests to compare the components - like we do in hmrc-frontend
@@ -76,6 +79,7 @@ This has been introduced to insulate the cookie banner from custom CSS overridin
 * Good, because it removes complexity
 * Good, because it reduces risk of being not aligned with `govuk-frontend` implementation
 * Bad, because it increases risk of the styles being affected by overrides
+* Bad, because there is a risk that having styles updated in hmrc-frontend would try to apply them to not updated Cookie Banner
 
 ## Links
 
