@@ -24,12 +24,12 @@
     "dot-properties": "1.1.2",
     "govuk-frontend": "5.10.1",
     "js-cookie": "^3.0.5",
-    "playwright": "^1.65.1",
+    "playwright": "^1.66.0",
     "style-loader": "4.0.0",
     "ts-loader": "9.6.2",
     "typescript": "5.4.5",
-    "webpack": "5.111.0",
-    "webpack-cli": "7.2.3"
+    "webpack": "5.113.0",
+    "webpack-cli": "7.3.3"
   },
   "devDependencies": {
     "@babel/preset-typescript": "^7.29.16",
@@ -44,9 +44,9 @@
     "jest-environment-jsdom": "^30.5.2",
     "jest-jasmine2": "^30.5.2",
     "jsdom": "^16.2.2",
-    "playwright-chromium": "1.64.1",
-    "playwright-core": "1.64.1",
-    "sass": "^1.108.2",
+    "playwright-chromium": "1.66.0",
+    "playwright-core": "1.66.0",
+    "sass": "^1.109.0",
     "sass-loader": "15.0.0",
     "ts-jest": "^29.4.15"
   },
