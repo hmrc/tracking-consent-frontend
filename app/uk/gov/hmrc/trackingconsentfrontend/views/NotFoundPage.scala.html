@@ -14,13 +14,12 @@
  * limitations under the License.
  *@
 
-@this(
-  errorTemplate: ErrorTemplate
-)
+@this(layout: Layout)
 
-@()(implicit request: Request[?], messages: Messages, appConfig: AppConfig)
-@errorTemplate(
- messages("global.error.pageNotFound404.title"),
- messages("global.error.pageNotFound404.heading"),
- messages("global.error.pageNotFound404.message")
-)
+@()(implicit request: RequestHeader, messages: Messages)
+
+@layout(pageTitle = Some(messages("notFound.pageTitle"))) {
+ <h1 class="govuk-heading-xl">@{messages("notFound.heading")}</h1>
+ <p class="govuk-body">@{messages("notFound.paragraph1")}</p>
+ <p class="govuk-body">@{messages("notFound.paragraph2")}</p>
+}

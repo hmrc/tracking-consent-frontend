@@ -63,3 +63,9 @@ cookieSettings.saveConfirmation.banner.title = Llwyddiant
 cookieSettings.saveConfirmation.title = Wedi cadw’ch gosodiadau cwcis
 cookieSettings.saveConfirmation.paragraph1 = Gall gwasanaethau eraill y llywodraeth osod cwcis ychwanegol ac, os felly, bydd ganddynt eu polisi a’u baner cwcis eu hunain.
 cookieSettings.saveConfirmation.link.text =  Ewch yn ôl i’r dudalen yr oeddech yn edrych arni
+
+## Not Found Page
+notFound.pageTitle=Heb ddod o hyd i’r dudalen – GOV.UK
+notFound.heading=Heb ddod o hyd i’r dudalen
+notFound.paragraph1=Os gwnaethoch deipio’r cyfeiriad gwe, dylech wirio ei fod yn gywir.
+notFound.paragraph2=Os gwnaethoch bastio’r cyfeiriad gwe, dylech wirio’ch bod wedi copïo’r cyfeiriad yn llawn.
