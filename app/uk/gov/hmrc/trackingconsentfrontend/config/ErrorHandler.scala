@@ -22,11 +22,12 @@ import play.api.mvc.RequestHeader
 import play.twirl.api.Html
 import uk.gov.hmrc.play.bootstrap.frontend.http.FrontendErrorHandler
 import uk.gov.hmrc.trackingconsentfrontend.views.html.components.ErrorTemplate
+import uk.gov.hmrc.trackingconsentfrontend.views.html.NotFoundPage
 
 import scala.concurrent.{ExecutionContext, Future}
 
 @Singleton
-class ErrorHandler @Inject() (val messagesApi: MessagesApi, errorPage: ErrorTemplate)(using
+class ErrorHandler @Inject() (val messagesApi: MessagesApi, errorPage: ErrorTemplate, notFoundPage: NotFoundPage)(using
   appConfig: AppConfig,
   protected val ec: ExecutionContext
 ) extends FrontendErrorHandler {
@@ -35,4 +36,8 @@ class ErrorHandler @Inject() (val messagesApi: MessagesApi, errorPage: ErrorTemp
     request: RequestHeader
   ): Future[Html] =
     Future.successful(errorPage(pageTitle, heading, message))
+
+  override def notFoundTemplate(using request: RequestHeader): Future[Html] = Future {
+    notFoundPage()
+  }
 }
