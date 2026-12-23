@@ -35,7 +35,7 @@ class ErrorHandler @Inject() (val messagesApi: MessagesApi, errorPage: ErrorTemp
   override def standardErrorTemplate(pageTitle: String, heading: String, message: String)(using
     request: RequestHeader
   ): Future[Html] =
-    Future.successful(errorPage(pageTitle, heading, message))
+    Future.successful(errorPage(pageTitle, heading, List(message)))
 
   override def notFoundTemplate(using request: RequestHeader): Future[Html] = Future {
     notFoundPage()
